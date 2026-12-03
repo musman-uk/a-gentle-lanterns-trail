@@ -17,3 +17,11 @@ node_modules/
 
 # Temporary files
 *.tmp
+
+# Local Code Bundles and Changes
+code.txt
+*-code.txt
+apply-changes.mjs
+undo-changes.mjs
+.apply-backup/
+code-bundle.txt
