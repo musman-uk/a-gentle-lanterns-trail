@@ -1,6 +1,6 @@
 # 🏮 A Gentle Lantern's Trail
 
-This repository contains [A Gentle Lantern's Trail](https://musman-uk.itch.io/a-gentle-lanterns-trail) - a 2D game built in GDevelop that is about movement, light, and the connection between the two.
+This repository contains [A Gentle Lantern's Trail](https://musman-uk.itch.io/a-gentle-lanterns-trail) - a 2D game built in GDevelop about a cart guiding a lantern to its destination.
 
 ---
 
