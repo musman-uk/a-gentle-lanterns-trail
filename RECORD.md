@@ -81,20 +81,20 @@
 
 ## 5. Roadmap
 
-### v0.1.0 — Prototype
+### v0.1.0 – Prototype
 - Implement stable lantern glow system  
 - Add basic light trails tied to movement  
 - Introduce ambient audio  
 - Validate movement‑driven interaction model  
 - Prepare first exportable build  
 
-### v0.2.0 — Atmosphere Pass
+### v0.2.0 – Atmosphere Pass
 - Refine glow behaviour and trail persistence  
 - Add minimal environmental reactivity  
 - Improve palette and lighting consistency  
 - Explore optional expressive interactions  
 
-### v1.0.0 — First Release
+### v1.0.0 – First Release
 - Finalise core mechanic and tone  
 - Add optional features (lantern types, subtle puzzles, colour shifts)  
 - Ensure stable performance and deterministic behaviour  
